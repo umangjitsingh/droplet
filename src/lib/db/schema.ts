@@ -29,6 +29,6 @@ export const file=pgTable("file",{
 
 });
 
-export const SelectFile = typeof file.$inferSelect;
-export const InsertFile=typeof file.$inferInsert;
+export type SelectFile = typeof file.$inferSelect;
+export type InsertFile=typeof file.$inferInsert;
 
