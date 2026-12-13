@@ -13,17 +13,22 @@
     "db:generate": "drizzle-kit generate"
   },
   "dependencies": {
+    "@hookform/resolvers": "^7.0.12",
     "@neondatabase/serverless": "^1.2.2",
+    "bcryptjs": "^3.0.3",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^1.0.0-rc.6",
     "next": "16.5.1",
+    "next-auth": "^5.0.0-beta.32",
     "react": "19.3.1",
     "react-dom": "19.3.1",
+    "react-hook-form": "^7.93.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.2",
     "@tailwindcss/turbopack": "4.3.3",
+    "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
